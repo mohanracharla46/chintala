@@ -613,18 +613,21 @@ ol {
 }
 
 .about-image-frame {
-  background-color: var(--color-ivory);
+  background: radial-gradient(circle at 50% 38%, #FFFFFF 0%, #F4EFE4 100%);
   border: 1px solid var(--color-hairline);
   border-top: 3px solid var(--color-gold);
-  padding: 0.75rem;
+  border-bottom: 3px solid var(--color-bjp-green);
+  padding: 1.5rem 1.25rem 0;
+  overflow: hidden;
 }
 
 .about-img {
   width: 100%;
-  aspect-ratio: 399 / 501;
-  object-fit: cover;
-  object-position: center top;
-  background-color: var(--color-white);
+  aspect-ratio: 1026 / 1533;
+  object-fit: contain;
+  object-position: center bottom;
+  background-color: transparent;
+  filter: drop-shadow(0 12px 24px rgba(14, 77, 36, 0.14));
 }
 
 .image-caption {
