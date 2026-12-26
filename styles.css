@@ -164,12 +164,18 @@ ol {
   justify-content: center;
   width: 36px;
   height: 36px;
-  background-color: #138808;
-  color: var(--color-white);
+  background-color: var(--color-white);
+  color: var(--color-saffron-deep);
   font-family: var(--font-serif);
   font-size: 0.74rem;
   font-weight: 700;
   letter-spacing: 0.08em;
+}
+
+.brand-text-group {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
 }
 
 .brand-text {
@@ -178,6 +184,16 @@ ol {
   font-weight: 600;
   letter-spacing: 0.01em;
   color: var(--color-white);
+}
+
+.brand-subtext {
+  margin-top: 0.12rem;
+  font-family: var(--font-sans);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--color-cream);
 }
 
 .nav-list {
@@ -421,7 +437,7 @@ ol {
   gap: 2.25rem;
   width: 100%;
   max-width: 540px;
-  margin-top: 3rem;
+  margin-top: 1.5rem;
   padding-top: 1.75rem;
   border-top: 1px solid rgba(255, 255, 255, 0.24);
 }
@@ -452,7 +468,7 @@ ol {
 .hero-card {
   position: relative;
   width: 100%;
-  max-width: 376px;
+  max-width: 340px;
 }
 
 .hero-card-accent {
@@ -476,7 +492,7 @@ ol {
 
 .hero-portrait-img {
   width: 100%;
-  aspect-ratio: 1 / 1;
+  aspect-ratio: 3 / 4;
   object-fit: cover;
   object-position: center top;
   display: block;
