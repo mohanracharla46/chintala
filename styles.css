@@ -119,10 +119,9 @@ ol {
   width: 100%;
   height: var(--header-height);
   z-index: 100;
-  background-color: rgba(110, 36, 3, 0.9);
-  backdrop-filter: blur(12px);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
-  transition: background-color var(--transition-base), height var(--transition-base);
+  background-color: #E86314;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.22);
+  transition: background-color var(--transition-base), height var(--transition-base), box-shadow var(--transition-base);
 }
 
 .site-header::before {
@@ -132,12 +131,13 @@ ol {
   left: 0;
   width: 100%;
   height: 3px;
-  background: linear-gradient(90deg, #FF7A2F 0%, #FFFFFF 50%, #0F6E06 100%);
+  background: linear-gradient(90deg, #FF944D 0%, #FFFFFF 50%, #0F6E06 100%);
 }
 
 .site-header.is-scrolled {
   height: 66px;
-  background-color: rgba(92, 30, 3, 0.98);
+  background-color: #D4540A;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.14);
 }
 
 .site-header .container {
@@ -165,7 +165,7 @@ ol {
   width: 36px;
   height: 36px;
   background-color: var(--color-white);
-  color: var(--color-saffron-deep);
+  color: #E86314;
   font-family: var(--font-serif);
   font-size: 0.74rem;
   font-weight: 700;
@@ -273,7 +273,7 @@ ol {
 }
 
 /* ==========================================================================
-   Hero Section — Swiss-Editorial Saffron Grid with Accessible Contrast
+   Hero Section — Light Warm Ivory/Saffron Canvas with Crisp Dark Type
    ========================================================================== */
 
 .hero {
@@ -283,12 +283,12 @@ ol {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  padding: calc(var(--header-height) + clamp(2.5rem, 5vh, 4.5rem)) 0 clamp(1.75rem, 3.5vh, 2.75rem);
+  padding: calc(var(--header-height) + clamp(2rem, 4vh, 3.5rem)) 0 clamp(1.5rem, 3vh, 2.25rem);
   background:
-    radial-gradient(circle at 78% 36%, rgba(255, 198, 128, 0.16), transparent 48%),
-    radial-gradient(circle at 12% 85%, rgba(15, 110, 6, 0.22), transparent 42%),
-    linear-gradient(135deg, #B94608 0%, #8C3105 55%, #6A2303 100%);
-  color: var(--color-white);
+    radial-gradient(circle at 82% 30%, rgba(232, 99, 20, 0.14), transparent 50%),
+    radial-gradient(circle at 12% 88%, rgba(255, 160, 80, 0.12), transparent 45%),
+    linear-gradient(135deg, #FFFBF5 0%, #FFF2E3 55%, #FDE6CC 100%);
+  color: var(--color-charcoal);
   overflow: hidden;
 }
 
@@ -296,8 +296,8 @@ ol {
   position: absolute;
   inset: 0;
   background-image:
-    linear-gradient(to right, rgba(255, 255, 255, 0.045) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+    linear-gradient(to right, rgba(201, 79, 10, 0.055) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(201, 79, 10, 0.04) 1px, transparent 1px);
   background-size: 96px 96px;
   pointer-events: none;
   z-index: 0;
@@ -325,13 +325,13 @@ ol {
   align-items: center;
   gap: 0.65rem;
   padding: 0.42rem 0.95rem;
-  border: 1px solid rgba(255, 255, 255, 0.28);
-  background-color: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(232, 99, 20, 0.3);
+  background-color: rgba(255, 255, 255, 0.72);
   font-size: 0.72rem;
   font-weight: 600;
   letter-spacing: 0.18em;
   text-transform: uppercase;
-  color: var(--color-white);
+  color: var(--color-saffron-deep);
   margin-bottom: 1.75rem;
 }
 
@@ -339,7 +339,7 @@ ol {
   width: 7px;
   height: 7px;
   border-radius: 50%;
-  background-color: #2EB82E;
+  background-color: #E86314;
   flex-shrink: 0;
 }
 
@@ -350,13 +350,13 @@ ol {
   line-height: 1.07;
   letter-spacing: 0;
   word-spacing: 0.08em;
-  color: var(--color-white);
+  color: #1A1A1A;
   max-inline-size: 16ch;
   text-wrap: balance;
 }
 
 .hero-title-accent {
-  color: var(--color-cream);
+  color: #E86314;
 }
 
 .hero-subtitle {
@@ -364,13 +364,13 @@ ol {
   font-size: clamp(1rem, 1.2vw, 1.15rem);
   font-weight: 400;
   line-height: 1.65;
-  color: rgba(255, 255, 255, 0.9);
+  color: #3E3A36;
   max-width: 48ch;
   margin-bottom: 2.25rem;
 }
 
 .hero-subtitle strong {
-  color: var(--color-white);
+  color: #1A1A1A;
   font-weight: 600;
 }
 
@@ -440,7 +440,7 @@ ol {
   max-width: 540px;
   margin-top: 1.5rem;
   padding-top: 1.75rem;
-  border-top: 1px solid rgba(255, 255, 255, 0.24);
+  border-top: 1px solid rgba(201, 79, 10, 0.22);
 }
 
 .hero-meta-item dt {
@@ -448,7 +448,7 @@ ol {
   font-weight: 600;
   letter-spacing: 0.16em;
   text-transform: uppercase;
-  color: var(--color-cream);
+  color: #C94F0A;
   margin-bottom: 0.3rem;
 }
 
@@ -456,7 +456,7 @@ ol {
   font-family: var(--font-serif);
   font-size: 1.12rem;
   font-weight: 600;
-  color: var(--color-white);
+  color: #1A1A1A;
   white-space: nowrap;
 }
 
@@ -478,7 +478,7 @@ ol {
   right: -14px;
   bottom: 14px;
   left: 14px;
-  border: 1px solid rgba(255, 231, 194, 0.42);
+  border: 1px solid rgba(232, 99, 20, 0.42);
   pointer-events: none;
   z-index: 0;
 }
@@ -488,7 +488,7 @@ ol {
   z-index: 1;
   background-color: var(--color-white);
   padding: 0.65rem;
-  box-shadow: 0 24px 56px rgba(32, 10, 0, 0.38);
+  box-shadow: 0 22px 48px rgba(143, 50, 5, 0.16);
 }
 
 .hero-portrait-img {
@@ -507,8 +507,8 @@ ol {
   gap: 0.2rem;
   background-color: var(--color-white);
   padding: 0.95rem 1.25rem 1rem;
-  border-top: 3px solid var(--color-bjp-green);
-  box-shadow: 0 18px 40px rgba(32, 10, 0, 0.28);
+  border-top: 3px solid #E86314;
+  box-shadow: 0 14px 32px rgba(143, 50, 5, 0.12);
 }
 
 .meta-name {
@@ -534,17 +534,17 @@ ol {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding-top: 2rem;
-  margin-top: 1.5rem;
-  border-top: 1px solid rgba(255, 255, 255, 0.16);
+  padding-top: 1.5rem;
+  margin-top: 1.25rem;
+  border-top: 1px solid rgba(201, 79, 10, 0.18);
 }
 
 .hero-location {
   font-size: 0.72rem;
-  font-weight: 500;
+  font-weight: 600;
   letter-spacing: 0.18em;
   text-transform: uppercase;
-  color: rgba(255, 255, 255, 0.8);
+  color: var(--color-muted);
 }
 
 .hero-scroll {
@@ -553,17 +553,17 @@ ol {
   gap: 0.55rem;
   min-height: 44px;
   font-size: 0.72rem;
-  font-weight: 500;
+  font-weight: 600;
   letter-spacing: 0.18em;
   text-transform: uppercase;
-  color: rgba(255, 255, 255, 0.9);
+  color: #C94F0A;
   cursor: pointer;
   transition: color var(--transition-base), transform var(--transition-base);
 }
 
 .hero-scroll:hover,
 .hero-scroll:focus-visible {
-  color: var(--color-cream);
+  color: #1A1A1A;
   transform: translateY(2px);
 }
 
@@ -1402,7 +1402,7 @@ ol {
   }
 
   .site-header.has-menu-open {
-    background-color: #5C1E03;
+    background-color: #D4540A;
     backdrop-filter: none;
   }
 
@@ -1431,10 +1431,10 @@ ol {
     left: 0;
     right: 0;
     z-index: 110;
-    background-color: #5C1E03;
-    border-top: 1px solid rgba(255, 255, 255, 0.14);
+    background-color: #D4540A;
+    border-top: 1px solid rgba(255, 255, 255, 0.18);
     border-bottom: 3px solid var(--color-bjp-green);
-    box-shadow: 0 18px 36px rgba(0, 0, 0, 0.35);
+    box-shadow: 0 18px 36px rgba(0, 0, 0, 0.25);
     padding: 0.5rem 1.25rem 1.5rem;
     opacity: 0;
     visibility: hidden;
