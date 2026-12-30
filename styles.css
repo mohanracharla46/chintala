@@ -1089,6 +1089,37 @@ ol {
   color: var(--color-gold);
 }
 
+.footer-socials {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem;
+  margin-top: 1rem;
+}
+
+.social-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 36px;
+  padding: 0.4rem 0.85rem;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  background-color: rgba(255, 255, 255, 0.06);
+  color: var(--color-white);
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  transition: background-color var(--transition-base), border-color var(--transition-base), color var(--transition-base), transform var(--transition-base);
+}
+
+.social-link:hover,
+.social-link:focus-visible {
+  background-color: #E86314;
+  border-color: #E86314;
+  color: var(--color-white);
+  transform: translateY(-2px);
+}
+
 .footer-copy {
   font-size: 0.82rem;
   color: rgba(247, 245, 239, 0.72);
